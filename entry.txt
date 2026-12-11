@@ -1,0 +1,1 @@
+ERR_ALARM_SNOOZED_9X: Sleep mode failed to terminate after nine snoozes; the bed has now claimed you as a permanent resident.
